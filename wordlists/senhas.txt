@@ -1,0 +1,7 @@
+123456
+password
+admin
+msfadmin
+12345
+qwerty
+letmein
